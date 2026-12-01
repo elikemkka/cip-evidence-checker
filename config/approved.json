@@ -1,0 +1,14 @@
+{
+  "approved_ports": [
+    {"port": 53, "protocol": "tcp", "reason": "DNS. Used by WSL and Ubuntu to look up website names."}
+  ],
+  "approved_admins": [
+    {"account": "root", "reason": "Built-in Linux superuser."},
+    {"account": "eliadotey", "reason": "My own account, created during Ubuntu setup."}
+  ],
+  "monitored_files": [
+    "/etc/passwd",
+    "/etc/group",
+    "/etc/sudoers"
+  ]
+}
