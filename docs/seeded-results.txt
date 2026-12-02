@@ -1,0 +1,25 @@
+Run 1 of 5
+  Clean system: no false alarms
+  Unapproved port: caught
+  Extra admin: caught
+Run 2 of 5
+  Clean system: no false alarms
+  Unapproved port: caught
+  Extra admin: caught
+Run 3 of 5
+  Clean system: no false alarms
+  Unapproved port: caught
+  Extra admin: caught
+Run 4 of 5
+  Clean system: no false alarms
+  Unapproved port: caught
+  Extra admin: caught
+Run 5 of 5
+  Clean system: no false alarms
+  Unapproved port: caught
+  Extra admin: caught
+
+Results from 5 runs on ELIKEM, 2026-12-02 16:06 EST
+Unapproved port caught: 5 of 5
+Extra admin caught: 5 of 5
+False alarms on a clean system: 0 of 5
